@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コーヒーノート — 豆の記録と抽出レシピ計算</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fdf6ee;
+    --text: #2e1c12;
+    --muted: #6b5a4a;
+    --accent: #5a3a24;
+    --accent-soft: #f2e4d0;
+    --border: #e0d0bd;
+    --link: #7a4a24;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17110c;
+      --text: #f2e4d0;
+      --muted: #bda98f;
+      --accent: #d9b48a;
+      --accent-soft: #2e2013;
+      --border: #3a2c1f;
+      --link: #e0b98a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    line-height: 1.85;
+    color: var(--text);
+    background: var(--bg);
+    text-align: center;
+  }
+  .icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  }
+  h1 { color: var(--accent); font-size: 1.9em; margin-bottom: 0.2em; }
+  p.tagline { color: var(--muted); font-size: 1.1em; }
+  .price {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+  }
+  section.features {
+    margin-top: 48px;
+    text-align: left;
+  }
+  section.features h2 {
+    color: var(--accent);
+    font-size: 1.2em;
+    text-align: center;
+  }
+  ul.feature-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 24px;
+    display: grid;
+    gap: 16px;
+  }
+  ul.feature-list li {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 20px;
+  }
+  ul.feature-list li .title {
+    font-weight: 700;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+  }
+  ul.feature-list li .desc {
+    color: var(--text);
+    font-size: 0.95em;
+  }
+  nav.links {
+    margin-top: 40px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+  nav.links a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  nav.links a:hover { background: var(--accent-soft); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<h1>コーヒーノート</h1>
+<p class="tagline">豆の記録と抽出レシピ計算を、自分だけの豆棚に。</p>
+<span class="price">¥500 買い切り・アカウント不要・完全オフライン</span>
+
+<section class="features">
+  <h2>できること</h2>
+  <ul class="feature-list">
+    <li>
+      <span class="title">豆の記録</span>
+      <span class="desc">銘柄・焙煎度・購入店・価格・評価・感想を写真付きでカード形式に記録。豆棚がそのまま主役画面に。</span>
+    </li>
+    <li>
+      <span class="title">抽出レシピと比率計算</span>
+      <span class="desc">豆量⇔湯量の比率を自動計算。投数と間隔をタイマーで管理し、湯温メモも残せます。</span>
+    </li>
+    <li>
+      <span class="title">抽出ログ</span>
+      <span class="desc">豆×レシピの組み合わせで、出来栄えを5段階評価。淹れるたびの記録が積み重なります。</span>
+    </li>
+    <li>
+      <span class="title">統計</span>
+      <span class="desc">焙煎度別の平均評価など、自分の好みの傾向が見えてきます。</span>
+    </li>
+  </ul>
+</section>
+
+<nav class="links">
+  <a href="support.html">サポート</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+</nav>
+
+<footer>コーヒーノート — ハンドドリップ愛好家のための記録帳</footer>
+</body>
+</html>
